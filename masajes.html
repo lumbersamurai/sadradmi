@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sad-Rami - Masajes y Tratamientos</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Playfair+Display:wght@400;700&display=swap"
+        rel="stylesheet">
+    <style>
+        /* Estilos rápidos para precios y duración */
+        .precio-anterior {
+            text-decoration: line-through;
+            color: #999;
+            font-size: 0.9rem;
+            margin-right: 10px;
+        }
+
+        .duracion {
+            display: block;
+            font-size: 0.9rem;
+            color: #6b5438;
+            margin-top: 5px;
+            font-style: italic;
+        }
+
+        .lista-opciones {
+            font-size: 0.9rem;
+            margin: 5px 0;
+            padding-left: 20px;
+            text-align: left;
+            color: #5a4028;
+        }
+
+        .etiqueta-promo {
+            background-color: #8b6b4b;
+            color: white;
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-size: 0.8rem;
+            vertical-align: middle;
+        }
+    </style>
+</head>
+
+<body>
+    <header class="header">
+        <div class="logo-container">
+            <a href="index.html">
+                <img loading="lazy" src="Imagenes/logo.webp" alt="Logo Sad-Rami" class="logo">
+            </a>
+        </div>
+        <nav class="nav-menu">
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+
+                <li class="dropdown-item">
+                    <a href="masajes.html" class="active">Masajes ▾</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="#paquetes" style="color: #8E7CC3; font-weight: bold;">★ Paquetes y Promos</a></li>
+                        <li><a href="#piel">Cuidado de la Piel</a></li>
+                        <li><a href="#pies">Cuidado de los Pies</a></li>
+                        <li><a href="#cuerpo">Cuidado del Cuerpo</a></li>
+                        <li><a href="#holistica">Terapia Holística</a></li>
+                    </ul>
+                </li>
+
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+        <div class="social-header">
+            <a href="https://www.facebook.com/profile.php?id=61587048038058" aria-label="Facebook" class="social-icon">
+                <img loading="lazy" src="Imagenes/Facebook_Logo_(2019).webp" alt="Facebook">
+            </a>
+            <a href="https://www.instagram.com/sad_rami_/" aria-label="Instagram" class="social-icon">
+                <img loading="lazy" src="Imagenes/Instagram_icon.webp" alt="Instagram">
+            </a>
+            <a href="https://wa.me/524421071416" aria-label="WhatsApp" class="social-icon">
+                <img loading="lazy" src="Imagenes/WhatsApp_icon.webp" alt="WhatsApp">
+            </a>
+        </div>
+    </header>
+
+    <section class="menu-section">
+        <div class="container">
+            <h2 class="section-title">Nuestros Servicios</h2>
+            <p class="menu-subtitle">Relájate y renueva tu energía con nuestros tratamientos</p>
+
+            <div id="paquetes" class="categoria-servicio">
+                <h3 class="categoria-titulo">✨ Paquetes Especiales ✨</h3>
+                <p class="menu-subtitle">Pormoción de apertura valida del 30 de enero al 10 de Marzo</p>
+                <p class="menu-subtitle">Los paquetes aplican para una persona y en una sola sesión</p>
+                <div class="menu-grid">
+
+                    <div class="menu-item" style="border-color: #8E7CC3;">
+                        <div class="menu-img-container">
+                            <img loading="lazy" src="Imagenes/Hielo_terapia.webp" alt="Paquete Hieloterapia"
+                                class="menu-img">
+                        </div>
+                        <div class="menu-details">
+                            <h3 style="color: #8E7CC3;">Paquete Facial Fresh</h3>
+                            <p>Combinación perfecta para renovar tu rostro: <strong>Mascarilla + Hielo terapia</strong>.
+                            </p>
+                            <span class="duracion">⏱ 60 minutos aprox.</span>
+                            <br>
+                            <span class="precio-anterior">$180</span>
+                            <span class="price">$150</span>
+                            <span class="etiqueta-promo">¡Oferta!</span>
+                        </div>
+                    </div>
+
+                    <div class="menu-item" style="border-color: #8E7CC3;">
+                        <div class="menu-img-container">
+                            <img loading="lazy" src="Imagenes/aura.webp" alt="Paquete Aura" class="menu-img">
+                        </div>
+                        <div class="menu-details">
+                            <h3 style="color: #8E7CC3;">Paquete Armonía</h3>
+                            <p>Sanación profunda para el espíritu: <strong>Limpieza de Aura + Aromaterapia</strong>.</p>
+                            <span class="duracion">⏱ 80 minutos aprox.</span>
+                            <br>
+                            <span class="precio-anterior">$450</span>
+                            <span class="price">$400</span>
+                            <span class="etiqueta-promo">¡Oferta!</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div
+                    style="text-align: center; margin-top: 30px; background-color: #F2ECF9; padding: 20px; border-radius: 15px; border: 1px dashed #8E7CC3;">
+                    <p style="font-size: 1.1rem; color: #5a4028; margin-bottom: 10px;">
+                        📢 <strong>¡Síguenos en redes!</strong>
+                    </p>
+                    <p style="color: #6B7280;">
+                        Sé el primero en enterarte de las nuevas promociones y paquetes exclusivos.
+                    </p>
+                    <div style="margin-top: 15px; display: flex; justify-content: center; gap: 15px;">
+                        <a href="https://www.facebook.com/profile.php?id=61587048038058" target="_blank">
+                            <img loading="lazy" src="Imagenes/Facebook_Logo_(2019).webp" style="width: 30px;"
+                                alt="Facebook">
+                        </a>
+                        <a href="https://www.instagram.com/sad_rami_/" target="_blank">
+                            <img loading="lazy" src="Imagenes/Instagram_icon.webp" style="width: 30px;" alt="Instagram">
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div id="piel" class="categoria-servicio">
+                <h3 class="categoria-titulo">Cuidado de la Piel</h3>
+                <div class="menu-grid">
+                    <div class="menu-item">
+                        <div class="menu-img-container">
+                            <img loading="lazy" src="Imagenes/Mascarilla.webp" alt="Mascarilla" class="menu-img">
+                        </div>
+                        <div class="menu-details">
+                            <h3>Mascarilla Reafirmante</h3>
+                            <p>Mascarilla con masaje en cara. Opciones:</p>
+                            <ul class="lista-opciones">
+                                <li>Hidratante</li>
+                                <li>Refrescante (después de playa)</li>
+                                <li>Relajante</li>
+                                <li>Detox</li>
+                            </ul>
+                            <span class="duracion">⏱ 30 minutos</span>
+                            <br>
+                            <span class="precio-anterior">$190</span>
+                            <span class="price">$100</span>
+                            <span class="etiqueta-promo">Inauguración</span>
+                        </div>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="menu-img-container">
+                            <img loading="lazy" src="Imagenes/Hielo_terapia.webp" alt="Hielo-terapia" class="menu-img">
+                        </div>
+                        <div class="menu-details">
+                            <h3>Hielo-terapia Facial</h3>
+                            <p>Masaje a base de hielo estimulando puntos de presión. Efecto antienvejecimiento.</p>
+                            <span class="duracion">⏱ 30 minutos</span>
+                            <br>
+                            <span class="precio-anterior">$150</span>
+                            <span class="price">$80</span>
+                            <span class="etiqueta-promo">Inauguración</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="pies" class="categoria-servicio">
+                <h3 class="categoria-titulo">Cuidado de los Pies</h3>
+                <div class="menu-grid">
+                    <div class="menu-item">
+                        <div class="menu-img-container">
+                            <img loading="lazy" src="Imagenes/reflexiologia.webp" alt="Reflexología" class="menu-img">
+                        </div>
+                        <div class="menu-details">
+                            <h3>Reflexología</h3>
+                            <p>Incluye exfoliación y puntos de acu-presión en el pie para estimular los órganos.</p>
+                            <span class="duracion">⏱ 50 minutos</span>
+                            <br>
+                            <span class="precio-anterior">$400</span>
+                            <span class="price">$200</span>
+                            <span class="etiqueta-promo">Inauguración</span>
+                        </div>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="menu-img-container">
+                            <img loading="lazy" src="Imagenes/piedras_calientes.webp" alt="Piedras Calientes"
+                                class="menu-img">
+                        </div>
+                        <div class="menu-details">
+                            <h3>Piedras Calientes</h3>
+                            <p>Masaje terapéutico para activar la circulación y estimular el drenaje de toxinas en pies
+                                y/o cuerpo.</p>
+                            <span class="duracion">⏱ 50 minutos</span>
+                            <br>
+                            <span class="precio-anterior">$400</span>
+                            <span class="price">$200</span>
+                            <span class="etiqueta-promo">Inauguración</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="cuerpo" class="categoria-servicio">
+                <h3 class="categoria-titulo">Cuidado del Cuerpo</h3>
+                <div class="menu-grid">
+                    <div class="menu-item">
+                        <div class="menu-img-container">
+                            <img loading="lazy" src="Imagenes/antiestres.webp" alt="Masaje Anti estrés"
+                                class="menu-img">
+                        </div>
+                        <div class="menu-details">
+                            <h3>Masaje Anti estrés</h3>
+                            <p>Se aplica en espalda, cuello y cabeza para liberar tensión acumulada.</p>
+                            <span class="duracion">⏱ 30 minutos</span>
+                            <br>
+                            <span class="precio-anterior">$280</span>
+                            <span class="price">$150</span>
+                            <span class="etiqueta-promo">Inauguración</span>
+                        </div>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="menu-img-container">
+                            <img loading="lazy" src="Imagenes/relajante.webp" alt="Masaje Relajante" class="menu-img">
+                        </div>
+                        <div class="menu-details">
+                            <h3>Masaje Relajante</h3>
+                            <p>Masaje de cuerpo completo para descanso total.</p>
+                            <span class="duracion">⏱ 50 minutos</span>
+                            <br>
+                            <span class="precio-anterior">$450</span>
+                            <span class="price">$300</span>
+                            <span class="etiqueta-promo">Inauguración</span>
+                        </div>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="menu-img-container">
+                            <img loading="lazy" src="Imagenes/Turco.webp" alt="Masaje Turco" class="menu-img">
+                        </div>
+                        <div class="menu-details">
+                            <h3>Masaje Turco</h3>
+                            <p>Con aceites naturales, movimientos perpendiculares y vibratorios para relajar el sistema
+                                nervioso.</p>
+                            <span class="duracion">⏱ 80 minutos</span>
+                            <br>
+                            <span class="precio-anterior">$600</span>
+                            <span class="price">$350</span>
+                            <span class="etiqueta-promo">Inauguración</span>
+                        </div>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="menu-img-container">
+                            <img loading="lazy" src="Imagenes/sueco.webp" alt="Masaje Sueco" class="menu-img">
+                        </div>
+                        <div class="menu-details">
+                            <h3>Masaje Sueco</h3>
+                            <p>Con toallas calientes, movimientos oscilatorios y de acu-presión para relajar músculos.
+                            </p>
+                            <span class="duracion">⏱ 80 minutos</span>
+                            <br>
+                            <span class="precio-anterior">$600</span>
+                            <span class="price">$350</span>
+                            <span class="etiqueta-promo">Inauguración</span>
+                        </div>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="menu-img-container">
+                            <img loading="lazy" src="Imagenes/Shiatsu.webp" alt="Masaje Shiatsu" class="menu-img">
+                        </div>
+                        <div class="menu-details">
+                            <h3>Masaje Shiatsu</h3>
+                            <p>Masaje relajante en silla para aminorar estrés en espalda, cuello y cabeza. Recomendado
+                                para personas que pasan mucho tiempo sentadas.</p>
+                            <span class="duracion">⏱ 60 minutos</span>
+                            <br>
+                            <span class="precio-anterior">$450</span>
+                            <span class="price">$300</span>
+                            <span class="etiqueta-promo">Inauguración</span>
+                        </div>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="menu-img-container">
+                            <img loading="lazy" src="Imagenes/Reductivo.webp" alt="Masaje Reductivo" class="menu-img">
+                        </div>
+                        <div class="menu-details">
+                            <h3>Masaje Reductivo</h3>
+                            <p>Masaje en zonas específicas con aparatología para desprender capas de grasa en varias
+                                sesiones.</p>
+                            <span class="duracion">⏱ 50 minutos</span>
+                            <p style="font-size: 0.9rem; color: #8E7CC3; font-style: italic; margin-top:5px;">
+                                *Nota: Se requiere llevar faja o venda.
+                            </p>
+                            <br>
+                            <span class="precio-anterior">$600</span>
+                            <span class="price">$350</span>
+                            <span class="etiqueta-promo">Inauguración</span>
+                        </div>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="menu-img-container">
+                            <img loading="lazy" src="Imagenes/Ventosas.webp" alt="Masaje con Ventosas" class="menu-img">
+                        </div>
+                        <div class="menu-details">
+                            <h3>Masaje con Ventosas</h3>
+                            <p>Masaje relajante de músculos y articulaciones. Recomendable para deportistas y personas
+                                que están de pie mucho tiempo.</p>
+                            <span class="duracion">⏱ 50 minutos</span>
+                            <br>
+                            <span class="precio-anterior">$550</span>
+                            <span class="price">$400</span>
+                            <span class="etiqueta-promo">Inauguración</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="holistica" class="categoria-servicio">
+                <h3 class="categoria-titulo">Terapia Holística</h3>
+                <div class="menu-grid">
+                    <div class="menu-item">
+                        <div class="menu-img-container">
+                            <img loading="lazy" src="Imagenes/cuarzos.webp" alt="Aromaterapia" class="menu-img">
+                        </div>
+                        <div class="menu-details">
+                            <h3>Aromaterapia y Cuarzos</h3>
+                            <p>Terapia para limpiar y sanar energías, miedos y tristeza.</p>
+                            <span class="duracion">⏱ 50 minutos</span>
+                            <br>
+                            <span class="precio-anterior">$600</span>
+                            <span class="price">$300</span>
+                            <span class="etiqueta-promo">Inauguración</span>
+                        </div>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="menu-img-container">
+                            <img loading="lazy" src="Imagenes/chakras.webp" alt="Alineación de Chakras"
+                                class="menu-img">
+                        </div>
+                        <div class="menu-details">
+                            <h3>Alineación de Chakras</h3>
+                            <p>Trabaja tu parte espiritual y energía corporal a través de mensajes de ángeles.</p>
+                            <span class="duracion">⏱ 50 minutos</span>
+                            <br>
+                            <span class="precio-anterior">$600</span>
+                            <span class="price">$300</span>
+                            <span class="etiqueta-promo">Inauguración</span>
+                        </div>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="menu-img-container">
+                            <img loading="lazy" src="Imagenes/elementos.webp" alt="Sanación 4 elementos"
+                                class="menu-img">
+                        </div>
+                        <div class="menu-details">
+                            <h3>Sanación 4 elementos</h3>
+                            <p>Sanación ancestral chamánica guiada, trabajando con elementos y cantos.</p>
+                            <span class="duracion">⏱ 50 minutos</span>
+                            <br>
+                            <span class="precio-anterior">$700</span>
+                            <span class="price">$350</span>
+                            <span class="etiqueta-promo">Inauguración</span>
+                        </div>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="menu-img-container">
+                            <img loading="lazy" src="Imagenes/aura.webp" alt="Limpieza de Aura" class="menu-img">
+                        </div>
+                        <div class="menu-details">
+                            <h3>Limpieza de Aura</h3>
+                            <p>Interpretación y limpieza del aura mediante pluma de luz, cuarzos y colores.</p>
+                            <span class="duracion">⏱ 30 minutos</span>
+                            <br>
+                            <span class="precio-anterior">$300</span>
+                            <span class="price">$150</span>
+                            <span class="etiqueta-promo">Inauguración</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-logo">
+            <img loading="lazy" src="Imagenes/logo.webp" alt="Logo Footer">
+        </div>
+        <p>© 2026 Sad-Rami. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
