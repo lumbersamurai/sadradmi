@@ -44,6 +44,165 @@
             font-size: 0.8rem;
             vertical-align: middle;
         }
+
+        /* ===== BANNER NUEVAS CLIENTAS (versión 1) ===== */
+        .banner-nuevas-clientas {
+            max-width: 860px;
+            margin: 0 auto 60px;
+            padding: 4px;
+            border-radius: 28px;
+            background: linear-gradient(135deg, #B8A6D9, #E8B7C8, #8E7CC3, #A7C7E7);
+            background-size: 300% 300%;
+            animation: gradientShift 6s ease infinite;
+            box-shadow: 0 12px 40px rgba(142, 124, 195, 0.3);
+        }
+
+        @keyframes gradientShift {
+            0% {
+                background-position: 0% 50%;
+            }
+
+            50% {
+                background-position: 100% 50%;
+            }
+
+            100% {
+                background-position: 0% 50%;
+            }
+        }
+
+        .banner-inner {
+            background: linear-gradient(160deg, #FDFBFF 0%, #F5F0FF 60%, #FFF0F6 100%);
+            border-radius: 25px;
+            padding: 40px 45px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .banner-inner::before {
+            content: '';
+            position: absolute;
+            top: -40px;
+            right: -40px;
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(184, 166, 217, 0.18), transparent 70%);
+            pointer-events: none;
+        }
+
+        .banner-inner::after {
+            content: '';
+            position: absolute;
+            bottom: -30px;
+            left: -30px;
+            width: 140px;
+            height: 140px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(232, 183, 200, 0.18), transparent 70%);
+            pointer-events: none;
+        }
+
+        .banner-icon-top {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            display: block;
+            animation: floatLeaf 3s ease-in-out infinite;
+        }
+
+        @keyframes floatLeaf {
+
+            0%,
+            100% {
+                transform: translateY(0px);
+            }
+
+            50% {
+                transform: translateY(-6px);
+            }
+        }
+
+        .banner-titulo {
+            font-family: 'Cinzel', serif;
+            font-size: 1.8rem;
+            color: #6B4FA0;
+            margin-bottom: 14px;
+            letter-spacing: 0.5px;
+        }
+
+        .banner-bienvenida {
+            color: #5a5070;
+            font-size: 1.05rem;
+            margin-bottom: 22px;
+            line-height: 1.7;
+        }
+
+        .banner-descuento {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background: linear-gradient(135deg, #8E7CC3, #B8A6D9);
+            color: white;
+            padding: 14px 30px;
+            border-radius: 50px;
+            margin-bottom: 22px;
+            box-shadow: 0 6px 20px rgba(142, 124, 195, 0.35);
+            font-size: 1.1rem;
+            line-height: 1.5;
+        }
+
+        .descuento-badge {
+            font-size: 1.4rem;
+            flex-shrink: 0;
+        }
+
+        .banner-descripcion {
+            color: #5a5070;
+            font-style: italic;
+            font-size: 1rem;
+            margin-bottom: 18px;
+        }
+
+        .banner-nota {
+            background-color: rgba(184, 166, 217, 0.15);
+            border-left: 4px solid #B8A6D9;
+            padding: 12px 18px;
+            border-radius: 0 12px 12px 0;
+            color: #6b5080;
+            font-size: 0.95rem;
+            text-align: left;
+            margin-bottom: 22px;
+            line-height: 1.6;
+        }
+
+        .banner-cta {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            font-family: 'Cinzel', serif;
+            font-size: 1.05rem;
+            color: #6B4FA0;
+            font-weight: 600;
+        }
+
+        .banner-heart {
+            font-size: 1.3rem;
+            animation: pulse 1.8s ease-in-out infinite;
+        }
+
+        @keyframes pulse {
+
+            0%,
+            100% {
+                transform: scale(1);
+            }
+
+            50% {
+                transform: scale(1.2);
+            }
+        }
     </style>
 </head>
 
@@ -89,6 +248,29 @@
         <div class="container">
             <h2 class="section-title">Nuestros Servicios</h2>
             <p class="menu-subtitle">Relájate y renueva tu energía con nuestros tratamientos</p>
+
+            <!-- BANNER NUEVAS CLIENTAS -->
+            <div class="banner-nuevas-clientas">
+                <div class="banner-inner">
+                    <div class="banner-icon-top">🌿</div>
+                    <h3 class="banner-titulo">Descuento Exclusivo para Nuevas Clientas</h3>
+                    <p class="banner-bienvenida">Como bienvenida a Sad-Rami, queremos que disfrutes nuestros servicios
+                        con una promoción especial.</p>
+                    <div class="banner-descuento">
+                        <span class="descuento-badge">✨</span>
+                        <p>Obtén entre <strong>30% y 50% de descuento</strong> en tu primera y segunda sesión.</p>
+                    </div>
+                    <p class="banner-descripcion">Permítenos acompañarte en una experiencia de relajación, equilibrio y
+                        bienestar.</p>
+                    <p class="banner-nota">📍 Después de la segunda visita, se aplicarán las tarifas regulares vigentes
+                        publicadas en nuestro sitio web.</p>
+                    <div class="banner-cta">
+                        <span>Tu bienestar comienza aquí. Reserva tu cita hoy mismo.</span>
+                        <span class="banner-heart">💚</span>
+                    </div>
+                </div>
+            </div>
+            <!-- FIN BANNER -->
 
             <div id="paquetes" class="categoria-servicio">
                 <h3 class="categoria-titulo">✨ Paquetes Especiales ✨</h3>
