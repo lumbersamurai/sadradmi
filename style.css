@@ -800,3 +800,51 @@ body {
 
     /* El cÃ¡lculo mueve la mitad de la tira para dar efecto infinito */
 }
+.hero,
+.about-section,
+.galeria-section,
+.menu-section,
+.contacto-section {
+    position: relative;
+    overflow: hidden;
+}
+
+.about-section > *:not(.deco),
+.galeria-section > *:not(.deco),
+.menu-section > *:not(.deco),
+.contacto-section > *:not(.deco) {
+    position: relative;
+    z-index: 1;
+}
+
+/* Decoraciones como fondo de seccion */
+:root {
+    --deco-opacity: 0.35;
+    --deco-size: clamp(200px, 28vw, 460px);
+}
+
+.hero::before,
+.about-section::before,
+.galeria-section::before,
+.menu-section::before,
+.contacto-section::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    pointer-events: none;
+    opacity: var(--deco-opacity);
+    background-image: url('Imagenes/deco-izq.webp'), url('Imagenes/deco-der.webp');
+    background-repeat: repeat-y, repeat-y;
+    background-position: left top, right 0 top 320px;
+    background-size: var(--deco-size) auto, var(--deco-size) auto;
+    -webkit-mask-image: linear-gradient(to right, #000 0%, transparent 32%, transparent 68%, #000 100%);
+    mask-image: linear-gradient(to right, #000 0%, transparent 32%, transparent 68%, #000 100%);
+}
+
+@media (max-width: 768px) {
+    :root {
+        --deco-opacity: 0.25;
+        --deco-size: 42vw;
+    }
+}
