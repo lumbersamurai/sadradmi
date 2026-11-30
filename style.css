@@ -819,7 +819,7 @@ body {
 
 /* Decoraciones como fondo de seccion */
 :root {
-    --deco-opacity: 0.35;
+    --deco-opacity: 0.60;
     --deco-size: clamp(200px, 28vw, 460px);
 }
 
